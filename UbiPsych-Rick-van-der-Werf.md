@@ -1,0 +1,14 @@
+Voor het vak UbiPsych werk ik aan opdrachten in het kader van
+
+## Week 1
+Deze week begonnen in het in teamverband aan UbiPysch aan de RDM kade in Rotterdam. De introductie was redelijk open, met diverse deelopdrachten per dagdeel. Ik ben bij de groep denkers geplaatst, want dit kwam uit mijn kolb test.
+
+* Analyseren
+* Ontwerpen
+* Testen
+* Creëren
+
+
+## week 2
+
+## week 3
