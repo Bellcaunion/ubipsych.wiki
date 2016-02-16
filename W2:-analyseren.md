@@ -1,5 +1,5 @@
 ###  PERCEPTIE versus COGNITIE #14
-[https://github.com/sofieschippers/team5/wiki/week-2](https://github.com/sofieschippers/team5/wiki/week-2) -> analyse
+De teamopdracht zoals we die gedaan hebben in de les: [https://github.com/sofieschippers/team5/wiki/week-2](https://github.com/sofieschippers/team5/wiki/week-2) -> analiseren
 
 * **Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?**
 Dit is van belang om te weten hoe mensen denken. Als je weet hoe mensen denken kun je het product voor hun op maat maken en de juiste user experience leveren. Dit heeft als gevolg dat je aannames uit de weg gaat betreft hoe zij dingen oppakken, wat zij wel doen en wat zij niet doen.
