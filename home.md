@@ -5,8 +5,9 @@ Deze week begonnen in het in teamverband aan UbiPysch aan de RDM kade in Rotterd
 
 * [Analyseren](https://github.com/Bellcaunion/ubipsych/wiki/Analyseren)
 * Ontwerpen
+* Prototypen
 * Testen
-* Creëren
+
 
 
 ## week 2
