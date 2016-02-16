@@ -1,15 +1,16 @@
 ### #18 Probleem opdelen    
 * **Beschrijf als team de begin- en doelsituatie van het gekozen probleem.**
-We willen tijdens de situatie 
+We willen tijdens de situatie voorkomen dat mensen vaststaan in hun enthousiasme. En te hard van stapel lopen. We verwachten dat mensen hierdoor vooral stappen gaan overstaan en gelijk al aan de realisatie van hun prototype beginnen. Hierdoor word dit een HiFi prototype waarop ze stuk lopen en dan de motivatie weg is en de deadline te dicht bij komt. Wij willen hier een oplossing voor bieden.
 * **Per student: beschrijf in een stroomdiagram (state-transition of activity diagram) een unieke manier om van bovengenoemd begin naar het doel te komen.**
-    Per student: identificeer en beschrijf een aanname die je doet
-    Per student: bedenk een testopstelling om je aanname te falcifiëren; te bewijzen dat je ongelijk hebt
+![2016-02-16 15 16 52](https://cloud.githubusercontent.com/assets/9056333/13078641/afeda176-d4c0-11e5-99ba-55da2006789c.jpg)
+* **Per student: identificeer en beschrijf een aanname die je doet**
 
-Definition of Done
+1. Studenten staan daadwerkelijk stappen over.
+1. Studenten krijgen focus als ze hun opdrachten voor hun zien.
+1. Studenten hebben het niet in de gaten wanneer zij te snel gaan.
+1. 
 
-    heldere begin- en doelsitatie van het probleem op de teampagina
-    per student: een diagram om van A naar B te komen
-    per student: een omschrijving van een test die bewijst dat je het fout hebt
+* **Per student: bedenk een testopstelling om je aanname te falcifiëren; te bewijzen dat je ongelijk hebt**
 
 ### #19 Testontwerp
 
