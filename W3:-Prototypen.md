@@ -2,7 +2,7 @@ Vandaag in de les bezig geweest met een prototype te bouwen rond een Arduino. We
 
 We zijn begonnen samen met Mio hoe we een arduino inbehoud gebruiken. Zo hebben we de tutorial gedaan betreft een lampje laten knipperen. Hier zijn we vervolgens een nieuwe stap op gaan maken door een [temperatuur sensor](https://iprototype.nl/products/components/sensors/thermistor) op aan te sluiten. Hierdoor hebben  we de tutorial analog inputs gebruikt en een knipperlampje gebruikt om temperatuur verschillen te registreren. Vervolgens een consolelog er bij gezet om op te vragen welke waardes hij uitzend. Zie video:
 
-VIDEO URL
+[Video test met arduino](https://youtu.be/iSPW1T-9PXQ)
 
 **Code**
 
