@@ -1,6 +1,6 @@
 Voor het vak UbiPsych werk ik aan opdrachten in het kader van
 
-### Week 1
+## Week 1
 Deze week begonnen in het in teamverband aan UbiPysch aan de RDM kade in Rotterdam. De introductie was redelijk open, met diverse deelopdrachten per dagdeel. Ik ben bij de groep denkers geplaatst, want dit kwam uit mijn kolb test.
 
 * [Analyseren](https://github.com/Bellcaunion/ubipsych/wiki/W1:-Analyseren)
@@ -8,7 +8,7 @@ Deze week begonnen in het in teamverband aan UbiPysch aan de RDM kade in Rotterd
 * Prototypen
 * Testen
 
-
+Deze week bestond vooral uit een beetje spelen en het vormen van een eerste idee waaraan we willen werken. Dit was vooral in het begin erg vaag wat de bedoeling was. Hierdoor was het lastig starten. Ik heb deze week geleerd dat starten van een nieuw project erg moeilijk kan zijn. Hierdoor heb ik na eigen mening ondermaats gepresteerd en vooral de aap een beetje uit de boom gekeken. Voor volgende week moet ik pro-actiever beginnen aan het project. Ook moet ik gewoon keuzes gaan maken wat ik wil doen en de opdrachten hier op proberen te richten.
 
 ## week 2
 * [Analyseren](https://github.com/Bellcaunion/ubipsych/wiki/w2:-Analyseren)
@@ -16,7 +16,7 @@ Deze week begonnen in het in teamverband aan UbiPysch aan de RDM kade in Rotterd
 * [Prototypen](https://github.com/Bellcaunion/ubipsych/wiki/W2:-prototypen)
 * [Testen](https://github.com/Bellcaunion/ubipsych/wiki/W2:-testen)
 
-### week 3
+## week 3
 * [Analyseren](https://github.com/Bellcaunion/ubipsych/wiki/w3:-Analyseren)
 * [Ontwerpen](https://github.com/Bellcaunion/ubipsych/wiki/W3:-Ontwerpen)
 * [Prototypen](https://github.com/Bellcaunion/ubipsych/wiki/W3:-Prototypen)
