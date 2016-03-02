@@ -19,4 +19,4 @@ Deze week begonnen in het in teamverband aan UbiPysch aan de RDM kade in Rotterd
 ### week 3
 * [Analyseren](https://github.com/Bellcaunion/ubipsych/wiki/w3:-Analyseren)
 * [Ontwerpen](https://github.com/Bellcaunion/ubipsych/wiki/W3:-Ontwerpen)
-* [Prototypen](https://github.com/Bellcaunion/ubipsych/wiki/W2:-Prototypen)
+* [Prototypen](https://github.com/Bellcaunion/ubipsych/wiki/W3:-Prototypen)
