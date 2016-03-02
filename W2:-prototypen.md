@@ -1,10 +1,6 @@
 ### Arduino vs. Q Edison
 
-* Laat de LED knipperen op de Q Edison én op de ingebouwde LED op een Arduino.
-
-1. laat bij beiden de LED snel knipperen.
-1. laat bij beiden de LED een morse-code bericht uitzenden.
-1. wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing.
+Deze les was dusdanig ingekort door de SLC les en een gesprek betreft waar het in de module fout loopt. Deze sessie was tussen de groep en Eric Mahieu en ik was daarbij notulist voor de facebook groep om zo de problemen aan te kaarten en kijken of dit ook bij de andere groepen zo is.
 
 * **Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.**
 
