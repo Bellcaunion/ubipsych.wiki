@@ -22,4 +22,6 @@ Deze week bestond vooral uit een beetje spelen en het vormen van een eerste idee
 * [Prototypen](https://github.com/Bellcaunion/ubipsych/wiki/W3:-Prototypen)
 
 ## week 5
+De week begonnen met een presentatie ter verdieping van de problemen die ontstaan zijn tijdens de voorgaande weken met deze modules. Wat ik hier van geleerd heb is dat ik meer mijn eigen plan moet trekken en de opdrachten als inspiratie moet gebruiken. Ik wil mij nu dus gaan focussen om zo snel mogelijk te beginnen aan een prototype te bouwen betreft ons concept dat we voor de Berlijn reis geformuleerd hebben. Ik wil een vorm uitwerken betreft een hardslag sensor betreft het feit dat ik wearables en fitnesstrackers interessant vind en zodoende meer kan leren over de technologie er achter.
+
 * [Analyseren](https://github.com/Bellcaunion/ubipsych/wiki/w5:-Analyseren)
