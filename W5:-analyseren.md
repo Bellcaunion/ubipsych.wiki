@@ -6,31 +6,31 @@ De laatste les hebben we eindelijk de knoop doorgehakt betreft hoe we ons concep
 
 Zo we begrijpen wat het verschil is tussen hoe apparaten reageren en hoe mensen reageren op factoren.
 
-* Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?
+* **Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?**
 
 Ik denk hier bij aan emoticons. Waarbij mensen emoties gebruiken om gevoelens te delen met andere. Een ander punt is een horrorfilm waar mensen reageren op wat zij op een beeld zien. Zij schikken of worden misselijk van de beelden die zij zien. Dieren zouden dit beeld bijvoorbeeld links laten liggen, maar mensen gaan er naar kijken en reageren op wat zij zien.
 
-* Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?
+* **Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?**
 
 De manier van kijken weergeeft hoe mensen reageren op iets. Als jij iemand strak aankijkt en wat zegt zal iemand het veel serieuzer opvatten dan wanneer mensen wegkijken tijdens het praten. Bij chimps is dat anders. Zij reageren meer op de reactie van de andere chimp. Die reactie krijgen zij dus veel later, omdat zij niet reageren op hoe de andere chimp kijkt.
 
-* Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?
+* **Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?**
 
 Natuurlijk kunnen dieren wel sociaal intelligent zijn. Het zal alleen per dier verschillen. Olifanten nemen bijvoorbeeld afscheid van elkaar als een familielid overlijd en blijven binnen hun groep. Daarnaast zijn er veel dieren die over hun jongen waken en weten wanneer zij eten nodig hebben of niet. Hieruit kun je opmaken dat zij wel degelijk sociaal intelligent zijn.
 
-* Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?
+* **Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?**
 
 Hierdoor heb je meer inzicht op de diversiteit van mensen het het emotioneel reageren op bepaalde elementen. Hierdoor ga je in jou proces meer kijken naar hoe reageert iemand als we dit gevoel opwekken bij iemand. En als we video toevoegen hoe moet de video gecast worden om een bepaald gevoel te creëren bij iemand.
 
-* Welke methoden ken je waarmee je op ToM kunt testen bij babies?
+* **Welke methoden ken je waarmee je op ToM kunt testen bij babies?**
 
 Dit zal vooral te maken hebben met eten en drinken. Hoe reageert een baby als deze honger heeft? De baby leer aldoende dat gillen resultaat op levert, maar wat als je een kind juist negeert als deze krijst? Dan zal deze een andere methode gaan ontwikkelen om toch de aandacht te krijgen om zich te voeden.
 
-* Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?
+* **Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?**
 
 Omdat dit vooral op gevoel op reactie is bij chimps. De reactie volgt op doen en niet op een signaal geven door middel van visuele communicatie. Bij chimps is het vooral of gelijk doen of met geluid duidelijk maken dat ze dit niet willen als gevolg dat een andere chimp iets doet.
 
-* Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?
+* **Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?**
 
 Mensen namelijk altijd op een bepaald punt sterker ontwikkeld zijn dan een ander punt. Als een communicatie vaardigheid slecht ontwikkeld is zal dit op andere als raar opgevat kunnen worden. Dit word als mensen als afwijkend gedrag ervaren en gelabeld onder een licht autistische of schizofrenische vorm.
 
