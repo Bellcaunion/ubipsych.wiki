@@ -20,3 +20,6 @@ Deze week bestond vooral uit een beetje spelen en het vormen van een eerste idee
 * [Analyseren](https://github.com/Bellcaunion/ubipsych/wiki/w3:-Analyseren)
 * [Ontwerpen](https://github.com/Bellcaunion/ubipsych/wiki/W3:-Ontwerpen)
 * [Prototypen](https://github.com/Bellcaunion/ubipsych/wiki/W3:-Prototypen)
+
+## week 5
+* [Analyseren](https://github.com/Bellcaunion/ubipsych/wiki/w5:-Analyseren)
