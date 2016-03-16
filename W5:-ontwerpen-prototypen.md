@@ -2,3 +2,12 @@ In de prototyping les met MIO en het team besproken wat wij willen testen. Dit i
 
 ### **Doel**
 Wij willen in ieder geval de hardslagsensor gaan toepassen om de hardslag te registreren van de gebruiker. Deze gaat in activatiemodus als de hardslag met meer dan 20% stijgt. Als de hardslag dan na 5 minuten nog steeds 10% hoger is dan zit je in de stresszone en gaat er een signaal naar het koffiezet apparaat die deze aanzet.
+
+### **Concept prototype: hardslag meten**
+Wij willen een test gaan doen om een te registreren of we hardslag kunnen in zetten om stress te meten. We plakken een hardslagsensor aan iemand en pijlen zo zijn rust hardslag. Eerst laten we iemand een rustig spel spelen als patience. Dit is zijn rustmodus. Vervolgs laten we iemand een actief reactiespel doen, waardoor deze stress ervaart en willen wij dit verschil registreren. Op deze basis hebben wij onze gegevens of dit daadwerkelijk een verschil maakt en of we dit kunnen activeren en filteren op een bewegingspiek. Ik ga er van uit dat er tussen die 2 games een verschil optreed aangezien als ik zelf actief game en zeer gefocust ben een hardslag verschil kan meten op gevoelsbasis. Ik doe de aannamen dat dit dan ook zo is voor werkdruk en aan hand van een game denk ik dat wij hier een valide test uit kunnen maken.
+
+### **Definitief concept**
+Zie teamblog
+
+### **reflectie**
+Deze sessie heb ik geleerd dat ik meer moet gaan denken vanuit de oplevering en hoe we het gaan toepassen in plaats ons idee betreft wat we gaan gebruiken. Op ons huidige niveau blijven we teveel hangen bij wat we gaan doen, maar hebben we nog geen flauw idee hoe we het gaan toepassen. Het concept van firmata spreekt mij ook aan om snel iets neer te kunnen zetten aangezien programmeren binnen onze groep moeilijk is. We moeten naar een zo makelijk mogelijk alternatief streven om focus te houden iets te kunnen maken. Vooral het maken en iets kunnen testen is belangrijker dan een valide product op leveren. Ik wil namelijk leren begrijpen hoe ik een sensor in kan zetten mij doel te bereiken en over te dragen aan een ITer. In de test doe ik ervaring op hoe deze sensor toe te passen in plaat van blijven zweven van we zetten een sensor in. Door concreter op de sensor in te gaan weet ik meer van de mogelijkheden van de sensor, zie ik nieuwe kansen en visie betreft mogelijkheden en kan ik tot eventueel slimmere oplossing komen.
