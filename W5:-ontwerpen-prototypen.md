@@ -1,0 +1,4 @@
+In de prototyping les met MIO en het team besproken wat wij willen testen. Dit is nog heel erg gericht op welke sensoren wij willen gebruiken en niet hoe we ze gaan inzetten. Hier heb ik uit opgemaakt dat ik eerst moet gaan ontwerpen wat wij willen neerzetten op de expo en hoe we dit tussentijds gaan testen. We gaan nu dus eerst een scenario neerzetten wat er gebeurt in ons prototype. Uit dit gesprek concluderend heb ik geleerd dat wij als groep teveel zitten te denken wat wij willen maar nog niet hoe.
+
+### **Doel**
+Wij willen in ieder geval de hardslagsensor gaan toepassen om de hardslag te registreren van de gebruiker. Deze gaat in activatiemodus als de hardslag met meer dan 20% stijgt. Als de hardslag dan na 5 minuten nog steeds 10% hoger is dan zit je in de stresszone en gaat er een signaal naar het koffiezet apparaat die deze aanzet.
