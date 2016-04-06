@@ -26,3 +26,9 @@ De week begonnen met een presentatie ter verdieping van de problemen die ontstaa
 
 * [Analyseren](https://github.com/Bellcaunion/ubipsych/wiki/w5:-Analyseren)
 * [Ontwerpen/prototypen](https://github.com/Bellcaunion/ubipsych/wiki/W5:-ontwerpen-prototypen)
+
+## week 8
+Deze week was de UbiPsych Expo. Op deze Expo presenteren wij onze product waar wij afgelopen kwartaal aan gewerkt hebben en kijken wij naar de producten van andere groepjes en verzamelen wij feedback van zowel studenten als docenten, om straks in te zetten in onze reflectie.
+
+* [UbiPsych EXPO](https://github.com/Bellcaunion/ubipsych/wiki/w8:-UbiPsych-EXPO)
+* [Module Reflectie](https://github.com/Bellcaunion/ubipsych/wiki/w8:-Module-Reflectie)
