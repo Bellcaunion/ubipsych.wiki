@@ -1,5 +1,5 @@
 ### Definitief concept
-
+Take a Break is een concept om mensen te ondersteunen in hun werkflow om ze zo productief mogelijk te houden. Door middel van een hartslag sensor in de muis van de gebruiker word er een stressniveau gemeten. In ons concept wanneer er een kwartier gemiddeld een hogere hartslag gemeten word ten aanzien van het begin zal het systeem een signaal versturen. In onze uitwerking zal dit een alarm zijn. In de definitieve uitwerking is dit een schakeling naar de Koffiezet automaat die het water begint op te warmen. De geur van de aroma's en geluid moet de gebruiker uit zijn stressflow breken om een koffiepauze in te lassen en tot rust te komen. Door deze onderbreking kan bij terugkomst gereflecteerd worden wat de stand van zaken is en door een frisse inkijk die op tijd geregistreerd is kan dit de gebruiker helpen tot betere verwerking van zijn stof, omdat bij cognitieve overload de gebruiker gestimuleerd word pauze te nemen om de belasting te ontladen.
 
 ### De module
 Ik persoonlijk vond dit een lastige module. Vooral, omdat ik het gevoel had dat de verbinding tussen de cyclussen niet duidelijk was en dit niet in verbinding met je eigen concept stond. Daarnaast werd er door docenten elkaar vaak tegen gesproken. Hierdoor ontstond er veel discussie in de groep en was de focus ver van waar het zou moeten wezen betreft de leerstof. 
