@@ -1,0 +1,11 @@
+### Opbouw
+Deze week was de oplevering van ons concept. Op de Expo hebben we een mooie centrale locatie gezocht om ons prototype te exposeren. Ik heb de laptop met software neer gezet en de arduino aangesloten. en getest via Processing of er nog wat gebeurt met de data-output. Omdat het output kabeltje afgebroken was en ik deze opnieuw gesoldeerd had werkte deze niet heel soepel meer, maar door je andere hand als geleider op de aansluiting te leggen communiceert deze soms de BMP naar processing door.
+
+Vervolgens heb ik de door Rosanne gemaakte props over de arduino heel gelegd. Dit was een muis, aangezien daar de hardslagsensor in zit die de stress meet. Naast de muis ligt het breadboardje met de LED die de hartslag registreert en de schakeling naar het alarm voor als prikkel wanneer jij aan je pauze moment toe bent.
+
+### EXPO
+Tijdens de expo kwamen er nog redelijk wat studenten langs onze expo. Vooral vond men het interessant dat wij via processing een visualisatie hebben van de hartslag. Studenten waren erg benieuwd naar hun hartslag en er kwamen diverse studenten een meting doen. Zodoende ons concept diverse malen uitgelegd. De reacties waren positief, maar dit vooral ook gericht op dat men hun hartslag kon meten en zij na bij ons geweest waren en het concept aangehoord hadden richting de koffie automaat gingen. Dus de activatie tot een pauze slaagt, maar bij de studenten niet zo zeer door stress, maar door trek in koffie te hebben door over koffie te praten. 
+
+Ik zelf heb ook wat testjes bij andere groepjes gedaan. Hieruit kwam naar voren dat veel uitwerkingen nog erg Lo-Fi waren of inbehout niet werkte. Wel hadden veel teams duidelijke concept posters met wat hun product zou moeten doen. Dit was heel erg vanuit ubutious computing opgezet en gericht op een product. Ik merk dat veel concepten niet gebouwd zijn om de human aspects en dat teams moeite te hebben dit te onderbouwen. Wij zelf hebben er wel wat over nagedacht, maar dit komt denk ik ook bij ons niet sterk genoeg naar voren.
+
+### Feedback
