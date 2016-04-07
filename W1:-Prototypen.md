@@ -36,7 +36,7 @@ Via de barcodes kun je programma's intern laden, maar je kan ook via een applica
 **welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet?**
 * Emoties lezen, want dit kan hij niet uitlezen
 * Pijn herkennen, hij voert een opdracht uit, maar weet niet wat een pijngrens is
-* Empathie hebben voor een ander, een arduino voelt niks
+* Empathie hebben voor een ander, een edison voelt niks
 * Blij zijn, geen emoties
 * Boos zijn, geen emoties
 
