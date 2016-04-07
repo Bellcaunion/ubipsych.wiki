@@ -1,0 +1,7 @@
+Deze week hebben we het RDM gedeelte als groep gereflecteerd en ons blog bijgewerkt. Vooral ons teamblog was nog matig ingevuld dus zijn we gezamenlijk gaan kijken naar wat we gedaan hebben. We zijn week voor week af gegaan en daar zijn notities van gemaakt. Na alles gedocumenteerd te hebben hebben we het geheel in 5 stukken gehakt en heeft ieder een onderdeel gekozen om uit te werken voor volgende week dinsdag, waar we ons concept gaan uitwerken.
+
+Ik zelf heb voor week 5 gekozen. Hier, omdat ik het prototype heb gebouwd dat we toen getest hebben en zodoende de in en outs kon beschrijven.
+
+### Reflectie
+
+Deze week heb ik vooral ervaren dat ik de kat te lang uit de boom gekeken heb en ik pro-actiever mijn team had moeten aansporen om het blog bij te werken. Ook had ik zelf initiatief kunnen nemen door een gedeelte op te pakken en een planning te maken wie wat zou oppakken in een eerder stadium. Zoals ik bijvoorbeeld bij de facebook campagne deed nam ik iniatief en een stukje leiding. Ik merk dat ik dit eigenlijk liever niet doe, maar dat het wel belangrijk is om te doen wil ik dingen voor elkaar krijgen. Ik kreeg dit bijvoorbeeld ook als peer-feedback van Rosanne dat ik best meer de leiding op mij mag nemen, omdat ik wel focus kan vinden en dingen voor elkaar krijg als ik de aandacht er aan geef.
