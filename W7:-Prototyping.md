@@ -1,0 +1,1 @@
+Deze week zijn we begonnen met een teamsessie om ons concept aan te scherpen en te bouwen.
