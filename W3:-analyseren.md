@@ -37,3 +37,6 @@ Ook raken mensen verslaafd aan het feit dat ze veel waardes aangedragen krijgen 
 
 bronnen: 
 [The Sensory Gap - University of California, Berkeley](https://www.google.nl/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&ved=0ahUKEwj15aa3oZ_LAhWrIJoKHWs_BPEQFgg6MAM&url=https%3A%2F%2Fbcourses.berkeley.edu%2Fcourses%2F1247347%2Ffiles%2F51149055%2Fdownload%3Fverifier%3DhtlBuJzC7bf8356UulWZMpJd0Q428ewUNowLX39S&usg=AFQjCNHYKL9HMbANSLsogkN5a5zCv8B-sw&sig2=8XHnw_OU_2lO7scu6zpzsg&bvm=bv.115339255,d.bGs&cad=rja)
+
+### reflectie
+Dit onderdeel stond weer vooral op kennisinput. Hoewel het nog steeds niet duidelijk is hoe we dit gaan toepassen op ons concept. Ik heb het hier nog voor lief genomen om te kijken of er nog wat veranderd was betreft vorige week. De les was voor een groot deel ook weer een discussie waar hier weer naar voren kwam dat de voldoendes van de opdracht leidend zijn en de goed een bonus is. Concept is iets voor in de vrije weken na het RDM. Zodoende is het weer niet echt duidelijk waar we heen gaan. Daarom heb ik mij maar gefocust op de opdrachten voor ik mijn motivatie verlies iets nuttigs te ondernemen.
