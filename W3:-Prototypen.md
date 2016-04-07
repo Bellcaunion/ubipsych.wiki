@@ -36,3 +36,6 @@ Nu de stap hoe kan ik dit zelf versterken? Zelf denk ik aan dat het lampje bij k
 Voor de vervolg tests hebben we 2 ideeën om uit te werken en tegen elkaar te vergelijken.
 * Een hardslagband wearable. Dit zouden we kunnen testen met een pulse sensor: [Heartrate voorbeeld](http://www.instructables.com/id/Talking-Arduino-Heart-Rate-Monitor/)
 * Door een smartstoel te maken die op basis van beweging en drukmeters in de stoel een signaal uitzend.
+
+### Reflectie
+mijn nieuwe aanpak lijkt zijn vruchten af te werpen, want we hebben nu gericht gedesignt naar ons concept en prototype. Zodoende de basis van de arduino leren gebruiken. Ik moet zeggen dat de arduino knap lastig is in gebruik. Het word even oefenen om dit onder de knie te krijgen. Vooral op programmeer vlak word dit een ramp, gelukkig lijkt er wel veel open data te zijn die te gebruiken is om iets neer te zetten.
