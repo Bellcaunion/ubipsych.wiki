@@ -31,12 +31,12 @@ Via de barcodes kun je programma's intern laden, maar je kan ook via een applica
 * Je kan de arduino zien, want het is een object.
 * Je kan hem horen als hij geluid maakt
 * Je kan hem voelen, door hem aan te raken of knoppen te bedienen
-* Ruiken en proefen zou kunnen als je er een systeem aan koppelt die geur verspreid of eten serveert zou proeven ook nog er bij kunnen.
+* Ruiken en proeven zou kunnen als je er een systeem aan koppelt die geur verspreid of eten serveert zou proeven ook nog er bij kunnen.
 
 **welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet?**
 * Emoties lezen, want dit kan hij niet uitlezen
 * Pijn herkennen, hij voert een opdracht uit, maar weet niet wat een pijngrens is
-* Emphatie hebben voor een ander, een arduino voelt niks
+* Empathie hebben voor een ander, een arduino voelt niks
 * Blij zijn, geen emoties
 * Boos zijn, geen emoties
 
