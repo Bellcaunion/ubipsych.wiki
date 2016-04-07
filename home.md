@@ -11,10 +11,14 @@ Deze week begonnen in het in teamverband aan UbiPysch aan de RDM kade in Rotterd
 Deze week bestond vooral uit een beetje spelen en het vormen van een eerste idee waaraan we willen werken. Dit was vooral in het begin erg vaag wat de bedoeling was. Hierdoor was het lastig starten. Ik heb deze week geleerd dat starten van een nieuw project erg moeilijk kan zijn. Hierdoor heb ik na eigen mening ondermaats gepresteerd en vooral de aap een beetje uit de boom gekeken. Voor volgende week moet ik pro-actiever beginnen aan het project. Ook moet ik gewoon keuzes gaan maken wat ik wil doen en de opdrachten hier op proberen te richten.
 
 ## week 2
+Deze week puntjes opgepakt betreft reflecteren op de edison testen van vorige week. Nog niet zoveel houvast kunnen vinden naar waar we heen gaan en nog wat moeite om ons concept te vormen.
+
 * [Analyseren](https://github.com/Bellcaunion/ubipsych/wiki/w2:-Analyseren)
 * [Ontwerpen](https://github.com/Bellcaunion/ubipsych/wiki/W2:-Ontwerpen)
 * [Prototypen](https://github.com/Bellcaunion/ubipsych/wiki/W2:-prototypen)
 * [Testen](https://github.com/Bellcaunion/ubipsych/wiki/W2:-testen)
+
+Ervaren heb ik deze week dat ik meer mijn eigen onderwijs moet gaan vormen en kritischer mag zijn en mijn bevindingen moet uitspreken. Deze week stond vooral in het teken van vast zitten en opdrachtjes uitvoeren die moeilijk te verbinden zijn. Voor volgende week weer ik kill your darling toepassen en ga ik mij harder maken om een concept rond te krijgen, waar ik kansen zie in het onderwerp stress.
 
 ## week 3
 * [Analyseren](https://github.com/Bellcaunion/ubipsych/wiki/w3:-Analyseren)
