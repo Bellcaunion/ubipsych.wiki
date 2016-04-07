@@ -1,5 +1,7 @@
 Dit was mijn eerste onderdeel van de 4 sessies van week 1. Dit was ook de meest vage sessie van de 4 sessies deze weel. We kregen hier een Edison One uitgedeeld met de opdracht deze te analyseren. Wegens gebrek aan stroom was het lastig om de documenten er bij te pakken dus zijn we vooral gaan kijken wat kan de edison One. We hebben globaal de in een discussie besproken hoe de sensoren tegenover de mens staan. Zo kan de Edison zien, horen en voelen door middel van zijn sensoren. ruiken en proeven kan hij echter niet.
-Volgens Rolf (docent) kan de Edison leren door ervaring. Hier ben ik het niet mee eens. Het blijven if statements. De edison blijft reageren op gebeurt dit, doe dit. Hij kan wel anticiperen, maar dat is op basis van hoe goed de if statements zijn geprogrammeerd.
+Volgens Rolf (docent) kan de Edison leren door ervaring. Hier ben ik het niet mee eens. Het blijven if statements. De edison blijft reageren op gebeurt dit, doe dit. Hij kan wel anticiperen, maar dat is op basis van hoe goed de if statements zijn geprogrammeerd. We hebben dit getest door wat te spelen met de Edison en te kijken welke zintuigen die gebruikt:
+
+[Speelsessie met de Edison](https://youtu.be/SbbgA8ksePU)
 
 ### Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison)
 * Spanning
