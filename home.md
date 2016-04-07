@@ -38,8 +38,7 @@ De week begonnen met een presentatie ter verdieping van de problemen die ontstaa
 
 ## week 7
 
-* Teamsessie
-* Workshop
+* [Workshop](https://github.com/Bellcaunion/ubipsych/wiki/W7:-Workshop)
 * [Prototyping](https://github.com/Bellcaunion/ubipsych/wiki/W7:-Prototyping)
 
 ## week 8
