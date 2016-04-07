@@ -5,8 +5,8 @@ Deze week begonnen in het in teamverband aan UbiPysch aan de RDM kade in Rotterd
 
 * [Analyseren](https://github.com/Bellcaunion/ubipsych/wiki/W1:-Analyseren)
 * [Ontwerpen](https://github.com/Bellcaunion/ubipsych/wiki/W1:-Ontwerpen)
-* Prototypen
-* Testen
+* [Prototypen](https://github.com/Bellcaunion/ubipsych/wiki/W1:-Prototypen)
+* [Testen](https://github.com/Bellcaunion/ubipsych/wiki/W1:-Testen)
 
 Deze week bestond vooral uit een beetje spelen en het vormen van een eerste idee waaraan we willen werken. Dit was vooral in het begin erg vaag wat de bedoeling was. Hierdoor was het lastig starten. Ik heb deze week geleerd dat starten van een nieuw project erg moeilijk kan zijn. Hierdoor heb ik na eigen mening ondermaats gepresteerd en vooral de aap een beetje uit de boom gekeken. Voor volgende week moet ik pro-actiever beginnen aan het project. Ook moet ik gewoon keuzes gaan maken wat ik wil doen en de opdrachten hier op proberen te richten.
 
