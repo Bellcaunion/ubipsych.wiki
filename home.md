@@ -19,12 +19,17 @@ Deze week puntjes opgepakt betreft reflecteren op de edison testen van vorige we
 Ervaren heb ik deze week dat ik meer mijn eigen onderwijs moet gaan vormen en kritischer mag zijn en mijn bevindingen moet uitspreken. Deze week stond vooral in het teken van vast zitten en opdrachtjes uitvoeren die moeilijk te verbinden zijn. Voor volgende week weer ik kill your darling toepassen en ga ik mij harder maken om een concept rond te krijgen, waar ik kansen zie in het onderwerp stress.
 
 ## week 3
+Deze week stappen ondernomen om een concept neer te zetten en meer mijn eigen onderwijs vorm te geven door te doen wat ik als belangrijk acht. We stappen meer af van de opdrachten en hebben een nieuw concept, waarbij we nu gericht naar een eerst echt prototype kunnen gaan werken.
+
 * [Analyseren](https://github.com/Bellcaunion/ubipsych/wiki/w3:-Analyseren)
 * [Ontwerpen](https://github.com/Bellcaunion/ubipsych/wiki/W3:-Ontwerpen)
 * [Prototypen](https://github.com/Bellcaunion/ubipsych/wiki/W3:-Prototypen)
+* [Testen](https://github.com/Bellcaunion/ubipsych/wiki/W3:-Testen)
+
+Ik heb mijn team mee kunnen kijken in mijn nieuwe onderwerp en ze daardoor hebben we nu stappen kunnen zetten richting een werkelijk prototype. De eerste stapjes met de arduino zijn gezet en ik heb ervaren dat dit nog een flinke uitdaging gaat worden. Wel heb ik een stuk meer houvast door mijn keuze door het anders aan te gaan pakken en mijn eigen onderwijs te vormen.
 
 ## week 4
-Deze week was de Berlijnreis. Deze week hebben wij zodoende niet aan het project gewerkt. Wel heeft deze braik er toe geleid dat we een stapje verder van het project staan en de volgende week met versie energie kunnen kijken waar we staan en hoe we het oppakken. Ook bied dit de docenten kansen tot het aanpakken op de opgetreden problemen en om daar een plan van aanpak voor te ontwikkelen.
+Deze week was de Berlijn reis. Deze week hebben wij zodoende niet aan het project gewerkt. Wel heeft deze braik er toe geleid dat we een stapje verder van het project staan en de volgende week met versie energie kunnen kijken waar we staan en hoe we het oppakken. Ook bied dit de docenten kansen tot het aanpakken op de opgetreden problemen en om daar een plan van aanpak voor te ontwikkelen.
 
 * [Berlijn reis](https://student.cmd.hro.nl/0885212/wordpress/?p=438)
 
