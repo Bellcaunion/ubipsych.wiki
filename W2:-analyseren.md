@@ -16,5 +16,5 @@ Ik denk dat dit in elkaars verlegde staat. Een reactie op iets zal afhankelijk z
 * **Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?**
 Ja scrollen is een voorbeeld hier van. We werken van boven naar beneden. Dit komt al vanuit het boek. dit doen we in een app of website ook vaak. als we veder willen zoeken we naar dat knopje onder.
 
-### Stroopeffect
-https://github.com/buimf/ubipsych/issues/15
+### Reflectie
+Deze les van analyseren was weer heel erg gericht op opdrachtjes maken. Het enige wat ik echt opgepikt heb van deze les is wat diepgang op enkele begrippen. We hebben wat punten besproken als team, maar ook dit waren punten die heel erg voor de hand lagen. Ook blijven we nog steeds kijken naar de edison terwijl ik hoopte dat we meer richting ons concept en de arduino om straks iets te bouwen. Rolf heeft zeker geprobeerd ons een les voor te schotelen waar we iets van kennis krijgen, maar hoe zich dit verhoud naar ons concept en een oplevering straks word steeds vager. Ik hoop dat ook dat we daar net als vorige week bij ontwerpen wel wat meer richting in krijgen, want tot dus ver lijkt dat de enige locatie waar we werken aan ons concept.
