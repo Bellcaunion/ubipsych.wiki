@@ -27,19 +27,25 @@ Deze week was de Berlijnreis. Deze week hebben wij zodoende niet aan het project
 * [Berlijn reis](https://student.cmd.hro.nl/0885212/wordpress/?p=438)
 
 ## week 5
-De week begonnen met een presentatie ter verdieping van de problemen die ontstaan zijn tijdens de voorgaande weken met deze modules. Wat ik hier van geleerd heb is dat ik meer mijn eigen plan moet trekken en de opdrachten als inspiratie moet gebruiken. Ik wil mij nu dus gaan focussen om zo snel mogelijk te beginnen aan een prototype te bouwen betreft ons concept dat we voor de Berlijn reis geformuleerd hebben. Ik wil een vorm uitwerken betreft een hardslag sensor betreft het feit dat ik wearables en fitnesstrackers interessant vind en zodoende meer kan leren over de technologie er achter.
+De week begonnen met een presentatie ter verdieping van de problemen die ontstaan zijn tijdens de voorgaande weken met deze modules. Wat ik hier van geleerd heb is dat ik meer mijn eigen plan moet trekken en de opdrachten als inspiratie moet gebruiken. Ik wil mij nu dus gaan focussen om zo snel mogelijk te beginnen aan een prototype te bouwen betreft ons concept dat we voor de Berlijn reis geformuleerd hebben. Ik wil een vorm uitwerken betreft een hartslag sensor betreft het feit dat ik wearables en fitnesstrackers interessant vind en zodoende meer kan leren over de technologie er achter.
 
 * [Analyseren](https://github.com/Bellcaunion/ubipsych/wiki/w5:-Analyseren)
 * [Ontwerpen/prototypen](https://github.com/Bellcaunion/ubipsych/wiki/W5:-ontwerpen-prototypen)
 
 ## week 6
+Deze week hebben we ons aandacht gericht op ons teamblog bij te werken, gezamenlijk te reflecteren wat we gedaan hebben en in het vervolg anders zouden doen. Vervolgens hebben we taken verdeeld wie wat schrijft om onze pagina vorm te geven en alles helder te hebben om vervolgens in ons persoonlijk verslag naar te reflecteren en bewijzen.
 
-* Teamsessie
+* [Teamsessie](https://github.com/Bellcaunion/ubipsych/wiki/W6:-Teamsessie)
+
+Deze week was vooral uitvoerend werk en ik merk dat ik eerder al strakker had moeten reflecteren in mijn persoonlijke blog en pro-actiever mijn team had aan moeten sporen het blog bij te werken. Ik heb uiteindelijk de hoofdpagina wat ingedeeld in stukjes en punten die ik uit mijn blog gevist heb ter ondersteuning van wie wat schrijft, maar dit hadden we gewoon wekelijks bij moeten houden en de verantwoording per week eerder aan een persoon moeten koppelen.
 
 ## week 7
+Deze week een groepsessie gehad om een begin aan uitwerking van de EXPO te maken. Hier zijn de taken verdeeld en heb ik gekozen voor het onderdeel met de arduino en dit werkend te krijgen, omdat ik dit als kans zie meer van de arduino te leren, zodat ik dit later in mijn studie of carriere kan in zetten. Ook heb ik deelgenomen aan de workshop.
 
 * [Workshop](https://github.com/Bellcaunion/ubipsych/wiki/W7:-Workshop)
 * [Prototyping](https://github.com/Bellcaunion/ubipsych/wiki/W7:-Prototyping)
+
+Geleerd heb ik dat de Arduino erg kwetsbaar is en zo ook de onderdelen. Zorg altijd dat je reserve onderdelen bij de hand hebt, voor als er iets kapot gaat. Ook moet ik meer mijn iteraties vastleggen door middel van foto's en video zodat ik mijn iteraties kan aantonen en bewijzen mocht er later iets stuk gaan.
 
 ## week 8
 Deze week was de UbiPsych Expo. Op deze Expo presenteren wij onze product waar wij afgelopen kwartaal aan gewerkt hebben en kijken wij naar de producten van andere groepjes en verzamelen wij feedback van zowel studenten als docenten, om straks in te zetten in onze reflectie.
