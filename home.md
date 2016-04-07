@@ -31,6 +31,9 @@ De week begonnen met een presentatie ter verdieping van de problemen die ontstaa
 
 * [Analyseren](https://github.com/Bellcaunion/ubipsych/wiki/w5:-Analyseren)
 * [Ontwerpen/prototypen](https://github.com/Bellcaunion/ubipsych/wiki/W5:-ontwerpen-prototypen)
+* [Testen](https://github.com/Bellcaunion/ubipsych/wiki/W5:-Testen)
+
+Deze week concrete stappen kunnen zetten bij het realiseren van een test die wij kunnen meenemen naar de definitieve uitwerking. Ik heb geleerd dat het uitwerken een lastige opgave gaat worden en dat ik moet gaan zoeken naar goede tutorials die mij kunnen begeleiden in de uitwerking. De test leverde wel een gewenst resultaat op dus de focus gaat definitief naar een concept met een hartslagsensor.
 
 ## week 6
 Deze week hebben we ons aandacht gericht op ons teamblog bij te werken, gezamenlijk te reflecteren wat we gedaan hebben en in het vervolg anders zouden doen. Vervolgens hebben we taken verdeeld wie wat schrijft om onze pagina vorm te geven en alles helder te hebben om vervolgens in ons persoonlijk verslag naar te reflecteren en bewijzen.
