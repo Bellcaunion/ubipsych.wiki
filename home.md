@@ -40,7 +40,7 @@ De week begonnen met een presentatie ter verdieping van de problemen die ontstaa
 
 * Teamsessie
 * Workshop
-* [Prototyping](https://github.com/Bellcaunion/ubipsych/wiki/W7:Pprototyping)
+* [Prototyping](https://github.com/Bellcaunion/ubipsych/wiki/W7:-Prototyping)
 
 ## week 8
 Deze week was de UbiPsych Expo. Op deze Expo presenteren wij onze product waar wij afgelopen kwartaal aan gewerkt hebben en kijken wij naar de producten van andere groepjes en verzamelen wij feedback van zowel studenten als docenten, om straks in te zetten in onze reflectie.
